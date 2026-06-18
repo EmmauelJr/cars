@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@layer components {
+    body {
+        font-family: "Outfit", sans-serif;
+    }
+}
+
+@theme {
+    --color-primary: #eb2525;
+    --color-primary-dull: #d81f1f;
+    --color-light: #f9f1f1;
+    --color-borderColor: #d2c4c4;
+    --color-muted-foreground: #877a91;
+}
